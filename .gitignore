@@ -1,0 +1,7 @@
+﻿Resources/*.sqlite
+Resources/*.db
+Dataset/*
+*.ipynb_checkpoints/
+*.zip
+*.7z
+*.tar.gz
